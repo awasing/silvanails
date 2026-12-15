@@ -5,7 +5,7 @@
 🔗 **No ar:** https://silvanails.mixrapp.com.br
 📱 **Página de links (bio):** https://silvanails.mixrapp.com.br/links
 
-![Logo SilvaNails](logo.png)
+![Logo SilvaNails](logo.jpg)
 
 ## O que o sistema faz
 
